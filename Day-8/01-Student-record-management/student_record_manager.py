@@ -21,10 +21,10 @@ def get_menu_choice():
       print("\nInvalid input! Please enter a number from 1 to 6.\n")
 
 def exit_application():
-    print("\n" + "=" * 65)
-    print("           Thank you for using Student Record Manager!")
-    print("    Your session has ended safely after saving all records.")
-    print("=" * 65 + "\n")
+    print("\n" + "=" * 50)
+    print("   Thank you for using Student Record Manager!")
+    print("      Your session has ended safely.")
+    print("=" * 50 + "\n")
 
 def is_duplicate_student(student_id):
   for student in students:
