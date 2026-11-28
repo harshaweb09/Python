@@ -26,6 +26,12 @@ def exit_application():
     print("    Your session has ended safely after saving all records.")
     print("=" * 65 + "\n")
 
+def is_duplicate_student(student_id):
+  for student in students:
+    if student["student_id"] == student_id:
+      return True
+  return False
+  
 while True:
   display_main_menu()
   choice = get_menu_choice()
