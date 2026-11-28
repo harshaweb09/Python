@@ -20,6 +20,12 @@ def get_menu_choice():
     except ValueError:
       print("\nInvalid input! Please enter a number from 1 to 6.\n")
 
+def exit_application():
+    print("\n" + "=" * 65)
+    print("           Thank you for using Student Record Manager!")
+    print("    Your session has ended safely after saving all records.")
+    print("=" * 65 + "\n")
+
 while True:
   display_main_menu()
   choice = get_menu_choice()
@@ -34,5 +40,5 @@ while True:
   elif choice == 5:
     print("Feature coming soon")
   elif choice == 6:
-    print("Completed")
+    exit_application()  
     break
