@@ -109,6 +109,7 @@ def view_students():
       f"{student['marks']:<6} "
       )
     print("-"*60)
+    print(f"\nTotal Students: {len(students)}")
 
 
 while True:
