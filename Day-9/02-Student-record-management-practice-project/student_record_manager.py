@@ -128,7 +128,7 @@ def search_student():
   student_id = get_student_id()
   for student in students:
     if student_id == student['student_id']:
-      print(f"Student ID : {student['student_id']}")
+      print(f"\nStudent ID : {student['student_id']}")
       print(f"Student Name : {student['name']}")
       print(f"Age : {student['age']}")
       print(f"Course : {student['course']}")
@@ -136,7 +136,20 @@ def search_student():
       return
   print(f"\nStudent with ID {student_id} was not found.")
   print(f"Please check the Student ID and try again.\n")
-    
+
+def remove_student():
+  print("\n========== DELETE STUDENT ==========")
+  if not students:
+    print("No student records found.")
+  else:
+    student_id = get_student_id()
+    for student in students:
+      if student_id == student['student_id']:
+        students.remove(student)
+        print(f"Student {student_id} has been deleted successfully!")
+        return
+    print(f"\nStudent with ID {student_id} was not found.")
+  
 while True:
   display_main_menu()
   choice = get_menu_choice()
@@ -149,7 +162,7 @@ while True:
   elif choice == 4:
     print("Feature coming soon")
   elif choice == 5:
-    print("Feature coming soon")
+    remove_student()
   elif choice == 6:
     exit_application()  
     break
