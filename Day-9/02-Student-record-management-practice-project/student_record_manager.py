@@ -87,13 +87,37 @@ def add_student():
 
   print("\nStudent registered successfully!")
 
+def view_students():
+  print("\n========== ALL REGISTERED STUDENTS ==========")
+  if not students:
+    print("\nNo student records found. Please register a student first.")
+  else:
+    print("\n"
+    f"{'Student ID':<12} "
+    f"{'Student Name':<20} "
+    f"{'Age':<6} "
+    f"{'Course':<10} "
+    f"{'Marks':<6} "
+    )
+    print("-"*60)
+    for student in students:
+      print(
+      f"{student['student_id']:<12} "
+      f"{student['name']:<20} "
+      f"{student['age']:<6} "
+      f"{student['course']:<10} "
+      f"{student['marks']:<6} "
+      )
+    print("-"*60)
+
+
 while True:
   display_main_menu()
   choice = get_menu_choice()
   if choice == 1:
     add_student()
   elif choice == 2:
-    print("Feature coming soon")
+    view_students()
   elif choice == 3:
     print("Feature coming soon")
   elif choice == 4:
