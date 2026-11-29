@@ -1,0 +1,105 @@
+students = []
+
+def display_main_menu():
+  print("\n========== STUDENT RECORD MANAGER ==========\n")
+  print("1.Add Student")
+  print("2.View All Students")
+  print("3.Search Student")
+  print("4.Update Student")
+  print("5.Delete Student")
+  print("6.Exit")
+
+def get_menu_choice():
+  while True:
+    try:
+      choice = int(input("\nChoose an option :  "))
+      if 1 <= choice <= 6:
+        return choice
+      else:
+        print("\nInvalid choice! Please select an option from 1 to 6.\n")
+    except ValueError:
+      print("\nInvalid input! Please enter a number from 1 to 6.\n")
+
+def exit_application():
+    print("\n" + "=" * 50)
+    print("   Thank you for using Student Record Manager!")
+    print("      Your session has ended safely.")
+    print("=" * 50 + "\n")
+
+def is_duplicate_student(student_id):
+  for student in students:
+    if student["student_id"] == student_id:
+      return True
+  return False
+
+def get_unique_student_id():
+  while True:
+    student_id = input("\nEnter student ID: ").strip().upper()
+    
+    if not student_id:
+        print("Student id cannot be empty.")
+    elif is_duplicate_student(student_id):
+      print("This Student ID already exists. Try another ID.")
+    else:
+      return student_id
+
+def input_text_and_validate(prompt):
+  while True:
+    text = input(f"Enter student {prompt}: ").strip()
+    if not text:
+      print(f"{prompt} cannot be empty.")
+      continue
+    if prompt == "Name":
+      return text.title()
+    elif prompt == "Course":
+      return text.upper()
+
+def get_student_age():
+  while True:
+    try:
+      age = int(input("Enter student age: "))
+      if age > 0:
+        return age
+      else:
+        print("Age must be positive.")
+    except ValueError:
+      print("Invalid input! Please enter a valid Integer" )
+
+def get_student_marks():
+  while True:
+    try:
+      marks = float(input("Enter student marks: "))
+      if 0 <= marks <= 100:
+        return marks
+      else:
+        print("Marks must be between 0 and 100.")
+    except ValueError:
+      print("Invalid input! Please enter a valid number." )
+
+def add_student():
+  student_id = get_unique_student_id()
+  name = input_text_and_validate("Name")
+  course = input_text_and_validate("Course")
+  age = get_student_age()
+  marks = get_student_marks()
+
+  students.append({"student_id":student_id,"name":name,"age":age,"course":course,"marks":marks})
+
+  print("\nStudent registered successfully!")
+
+while True:
+  display_main_menu()
+  choice = get_menu_choice()
+  if choice == 1:
+    add_student()
+  elif choice == 2:
+    print("Feature coming soon")
+  elif choice == 3:
+    print("Feature coming soon")
+  elif choice == 4:
+    print("Feature coming soon")
+  elif choice == 5:
+    print("Feature coming soon")
+  elif choice == 6:
+    exit_application()  
+    break
