@@ -43,6 +43,15 @@ def get_unique_student_id():
     else:
       return student_id
 
+def get_student_id():
+  while True:
+    student_id = input("\nEnter student ID: ").strip().upper()
+
+    if not student_id:
+        print("Student id cannot be empty.")
+    else:
+      return student_id
+
 def input_text_and_validate(prompt):
   while True:
     text = input(f"Enter student {prompt}: ").strip()
@@ -111,7 +120,23 @@ def view_students():
     print("-"*60)
     print(f"\nTotal Students: {len(students)}")
 
-
+def search_student():
+  print("\n========== SEARCH STUDENT ==========")
+  if not students:
+    print("\nNo student records found. Please register a student first.")
+    return
+  student_id = get_student_id()
+  for student in students:
+    if student_id == student['student_id']:
+      print(f"Student ID : {student['student_id']}")
+      print(f"Student Name : {student['name']}")
+      print(f"Age : {student['age']}")
+      print(f"Course : {student['course']}")
+      print(f"Marks : {student['marks']}")
+      return
+  print(f"\nStudent with ID {student_id} was not found.")
+  print(f"Please check the Student ID and try again.\n")
+    
 while True:
   display_main_menu()
   choice = get_menu_choice()
@@ -120,7 +145,7 @@ while True:
   elif choice == 2:
     view_students()
   elif choice == 3:
-    print("Feature coming soon")
+    search_student()
   elif choice == 4:
     print("Feature coming soon")
   elif choice == 5:
