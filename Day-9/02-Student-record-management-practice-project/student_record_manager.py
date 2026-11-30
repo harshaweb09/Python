@@ -149,7 +149,65 @@ def remove_student():
         print(f"Student {student_id} has been deleted successfully!")
         return
     print(f"\nStudent with ID {student_id} was not found.")
-  
+
+def actual_student_update(student):
+  while True:
+    print("1. Update Name")
+    print("2. Update Age")
+    print("3. Update Course")
+    print("4. Update Marks")
+    print("5. Back to Main Menu")
+
+    try:
+      choice = int(input("\nChoose a number based on what to update: "))
+      if 1 <= choice <= 5:
+        if choice == 1:
+          name = input_text_and_validate("Name")
+          student['name'] = name
+        elif choice == 2:  
+          age = get_student_age()
+          student['age'] = age
+        elif choice == 3:  
+          course = input_text_and_validate("Course")
+          student['course'] = course
+        elif choice == 4:
+          marks = get_student_marks()
+          student['marks'] = marks
+        elif choice == 5:
+          print("Returning to main menu.")
+          return
+        print("\nStudent details updated successfully!\n")
+        return
+      else:
+        print("\nInvalid choice! Select an option from 1 to 5.\n")
+        continue
+    except ValueError:
+      print("\nInvalid input! Enter a valid Integer")
+
+def update_student():
+    print("\n========== UPDATE STUDENT ==========")
+
+    if not students:
+        print("No student records found.")
+        return
+
+    student_id = get_student_id()
+
+    for student in students:
+      if student_id == student['student_id']:
+        print("\nStudent found!")
+        print(f"Student ID   : {student['student_id']}")
+        print(f"Student Name : {student['name']}")
+        print(f"Age          : {student['age']}")
+        print(f"Course       : {student['course']}")
+        print(f"Marks        : {student['marks']}")
+        print("\n")
+
+        actual_student_update(student)
+        return
+
+    print(f"\nStudent with ID {student_id} was not found.")          
+
 while True:
   display_main_menu()
   choice = get_menu_choice()
@@ -160,7 +218,7 @@ while True:
   elif choice == 3:
     search_student()
   elif choice == 4:
-    print("Feature coming soon")
+    update_student()
   elif choice == 5:
     remove_student()
   elif choice == 6:
