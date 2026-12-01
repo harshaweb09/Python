@@ -1,0 +1,48 @@
+1. Problem statement
+--------------------
+
+A college is organizing a technical workshop. Students can register using their Student IDs.
+
+However, each student is allowed to register only once. The application must prevent duplicate registrations and allow the organizer to manage registrations.
+
+Build a command-line application using Python.
+
+
+2. Functional requirements
+--------------------------
+
+Your application must provide these menu options:
+
+========== STUDENT REGISTRATION SYSTEM ==========
+
+1. Register Student
+2. View Registered Students
+3. Check Student Registration
+4. Cancel Registration
+5. View Total Registrations
+6. Exit
+
+Feature requirements:
+
+1.Register - Student	Accept a Student ID and     register it if not already registered.
+
+2.View Registrations - Display all registered Student IDs. 
+
+3.Check Registration - Check whether a particular Student ID is registered. 
+
+4.Cancel Registration -	Remove an existing registration.
+
+5.Total Registrations -	Display the total number of registered students.
+
+6.Exit - Terminate the application gracefully.
+
+
+3. Input validation
+-------------------
+
+- Student ID cannot be empty.
+- Remove leading and trailing whitespace.
+- Convert IDs to uppercase.
+- Reject duplicate registrations.
+- Handle attempts to cancel nonexistent registrations.
+- Handle invalid menu choices and non-numeric input.
