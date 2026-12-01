@@ -20,6 +20,13 @@ def get_choice():
     except ValueError:
       print("\nInvalid input! Please enter a number from 1 to 6.")
 
+def exit_app():
+  print("\n" + "=" * 50)
+  print("   Thank you for using Student Registration System!")
+  print("       Your session has ended successfully.")
+  print("          Have a great day!")
+  print("=" * 50 + "\n")
+
 while True:
   display_menu()
   choice = get_choice()
@@ -34,4 +41,4 @@ while True:
   elif choice == 5:
     print("Feature coming soon")
   elif choice == 6:
-    print("Feature coming soon")
+    exit_app()
