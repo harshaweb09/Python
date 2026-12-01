@@ -1,4 +1,4 @@
-students = {}
+students = set()
 
 def display_menu():
   print("\n========== STUDENT REGISTRATION SYSTEM ==========\n")
@@ -27,11 +27,19 @@ def exit_app():
   print("          Have a great day!")
   print("=" * 50 + "\n")
 
+def register_student():
+  student_id = input("\nEnter student ID: ").strip().upper()
+  if student_id in students:
+    print(f"\nStudent {student_id} is already registered!")
+  else:
+    students.add(student_id)
+    print(f"\nStudent {student_id} registered successfully!")
+    
 while True:
   display_menu()
   choice = get_choice()
   if choice == 1:
-    print("Feature coming soon")
+    register_student()
   elif choice == 2:
     print("Feature coming soon")
   elif choice == 3:
@@ -42,3 +50,4 @@ while True:
     print("Feature coming soon")
   elif choice == 6:
     exit_app()
+    break
