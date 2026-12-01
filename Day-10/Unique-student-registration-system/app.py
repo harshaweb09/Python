@@ -44,6 +44,13 @@ def view_registered_students():
     print(student)
   view_total_registrations()
 
+def check_student_registration():
+  student_id = input("\nEnter student ID: ").strip().upper()
+  if student_id in students:
+    print(f"\n{student_id} is registered for the workshop.")
+  else:
+    print(f"\n{student_id} is not registered for the workshop.")
+
 while True:
   display_menu()
   choice = get_choice()
@@ -52,7 +59,7 @@ while True:
   elif choice == 2:
     view_registered_students()
   elif choice == 3:
-    print("Feature coming soon")
+    check_student_registration()
   elif choice == 4:
     print("Feature coming soon")
   elif choice == 5:
