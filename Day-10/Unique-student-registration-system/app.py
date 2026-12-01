@@ -48,9 +48,12 @@ def view_total_registrations():
 
 def view_registered_students():
   print("\n========== REGISTERED STUDENTS ==========\n")
-  for student in students:
-    print(student)
-  view_total_registrations()
+  if not students:
+    print("No students registered yet.")
+  else:
+    for student in students:
+      print(student)
+    view_total_registrations()
 
 def check_student_registration():
   student_id = get_student_id()
