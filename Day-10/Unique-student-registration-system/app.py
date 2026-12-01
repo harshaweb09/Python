@@ -1,5 +1,13 @@
 students = set()
 
+def get_student_id():
+  while True:
+    student_id = input("\nEnter student ID: ").strip().upper()
+    if not student_id:
+      print("Student ID cannot be empty.")
+    else:
+      return student_id
+
 def display_menu():
   print("\n========== STUDENT REGISTRATION SYSTEM ==========\n")
   print("1. Register Student")
@@ -28,7 +36,7 @@ def exit_app():
   print("=" * 50 + "\n")
 
 def register_student():
-  student_id = input("\nEnter student ID: ").strip().upper()
+  student_id = get_student_id()
   if student_id in students:
     print(f"\nStudent {student_id} is already registered!")
   else:
@@ -45,14 +53,14 @@ def view_registered_students():
   view_total_registrations()
 
 def check_student_registration():
-  student_id = input("\nEnter student ID: ").strip().upper()
+  student_id = get_student_id()
   if student_id in students:
     print(f"\n{student_id} is registered for the workshop.")
   else:
     print(f"\n{student_id} is not registered for the workshop.")
 
 def cancel_student_registration():
-  student_id = input("\nEnter student ID: ").strip().upper()
+  student_id = get_student_id()
   if student_id in students:
     students.remove(student_id)
     print(f"\nRegistration for {student_id} cancelled successfully!")
