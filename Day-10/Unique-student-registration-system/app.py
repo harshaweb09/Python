@@ -38,13 +38,19 @@ def register_student():
 def view_total_registrations():
   print(f"\nTotal Registrations: {len(students)}")
 
+def view_registered_students():
+  print("\n========== REGISTERED STUDENTS ==========\n")
+  for student in students:
+    print(student)
+  view_total_registrations()
+
 while True:
   display_menu()
   choice = get_choice()
   if choice == 1:
     register_student()
   elif choice == 2:
-    print("Feature coming soon")
+    view_registered_students()
   elif choice == 3:
     print("Feature coming soon")
   elif choice == 4:
