@@ -51,6 +51,14 @@ def check_student_registration():
   else:
     print(f"\n{student_id} is not registered for the workshop.")
 
+def cancel_student_registration():
+  student_id = input("\nEnter student ID: ").strip().upper()
+  if student_id in students:
+    students.remove(student_id)
+    print(f"\nRegistration for {student_id} cancelled successfully!")
+  else:
+    print(f"\n{student_id} is not registered for the workshop.")
+
 while True:
   display_menu()
   choice = get_choice()
@@ -61,7 +69,7 @@ while True:
   elif choice == 3:
     check_student_registration()
   elif choice == 4:
-    print("Feature coming soon")
+    cancel_student_registration()
   elif choice == 5:
     view_total_registrations()
   elif choice == 6:
