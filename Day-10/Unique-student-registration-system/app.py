@@ -34,7 +34,10 @@ def register_student():
   else:
     students.add(student_id)
     print(f"\nStudent {student_id} registered successfully!")
-    
+
+def view_total_registrations():
+  print(f"\nTotal Registrations: {len(students)}")
+
 while True:
   display_menu()
   choice = get_choice()
@@ -47,7 +50,7 @@ while True:
   elif choice == 4:
     print("Feature coming soon")
   elif choice == 5:
-    print("Feature coming soon")
+    view_total_registrations()
   elif choice == 6:
     exit_app()
     break
