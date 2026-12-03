@@ -1,0 +1,66 @@
+Python Coding Challenge — Text Analyzer
+---------------------------------------
+Strings Practice     Beginner
+
+
+Your task is to build a command-line Text Analyzer using Python string methods.
+
+The objective is to take a sentence from the user, perform different text operations, and display the results.
+1. Problem statement
+Create a Python program that accepts a sentence from the user and analyzes it using built-in string operations.
+
+The program should clean the input, change its case, count characters, search for specific text, replace words, and manipulate the sentence.
+2. Input requirements
+Your program should:
+1. Ask the user to enter a sentence.
+2. Accept a sentence containing multiple words.
+3. Remove unnecessary whitespace from the beginning and end.
+4. Reject empty input or input containing only spaces.
+
+Example input:    
+
+Enter a sentence:   Python is fun and Java is popular
+
+3. Functional requirements
+Implement the following operations.
+No.	Operation	Expected behavior
+1	Clean sentence	Remove leading and trailing whitespace.
+2	Uppercase	Display the entire sentence in uppercase.
+3	Lowercase	Display the entire sentence in lowercase.
+4	Character count	Count occurrences of lowercase letter a.
+5	Starting check	Check whether the cleaned sentence starts with Python.
+6	Word replacement	Replace every occurrence of Java with Python.
+7	Split sentence	Divide the sentence into individual words.
+8	Join words	Join the individual words using - as the separator.
+
+Important rules:
+- Character counting is case-sensitive. Count lowercase a.
+- The starting check is case-sensitive.
+- Replace all occurrences of Java, not just the first one.
+- Do not remove punctuation from the sentence.
+- The joined words must use a hyphen between each word.
+
+4. Expected output
+
+SAMPLE INPUT
+
+Enter a sentence:   Python is fun and Java is popular
+
+EXPECTED OUTPUT
+
+Cleaned sentence: Python is fun and Java is popular
+
+Uppercase: PYTHON IS FUN AND JAVA IS POPULAR
+
+Lowercase: python is fun and java is popular
+
+Count of 'a': 4
+
+Starts with Python: True
+
+Replaced sentence: Python is fun and Python is popular
+
+Words: ['Python', 'is', 'fun', 'and', 'Java', 'is', 'popular']
+
+Hyphen joined: Python-is-fun-and-Java-is-popular
+
