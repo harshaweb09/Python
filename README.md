@@ -1,22 +1,58 @@
 # Python Learning Journey 🐍
 
-Hi! I'm learning Python and using this repository to keep track of my progress, practice exercises, and small projects.
+Hi! I'm learning Python and using this repository to document my progress, practice coding, solve problems, and build small projects.
 
-## What I'm Learning
+This repository represents my learning journey, from Python fundamentals to building practical applications.
 
-- Python fundamentals
+## What I've Learned
+
+### Python Fundamentals
 - Variables and data types
-- Conditions and loops
-- Functions
-- Lists, tuples, sets, and dictionaries
-- Problem-solving through coding
-- Building small projects
+- Operators and expressions
+- Conditional statements
+- Loops (`for`, `while`)
+- Functions and return values
+- Scope and reusable functions
+- User input and type conversion
+- Exception handling (`try`, `except`)
 
+### Python Data Structures
+- Lists and list operations
+- Tuples and immutability
+- Sets and unique elements
+- Dictionaries and key-value pairs
+- Nested data structures
+- Membership operators
+
+### Strings
+- String indexing and negative indexing
+- String slicing
+- String immutability
+- String methods
+- Searching, replacing, splitting, and joining strings
+
+### Other Concepts
+- F-string formatting
+- Input validation
+- List comprehensions
+  
 ## Projects
 
-| Project                 | Status    |
-| ----------------------- | --------- |
-| Command-Line Calculator | Completed |
+| # | Project | Status |
+|---|---|---|
+| 1 | Command-Line Calculator | Completed |
+| 2 | Student Grade Calculator | Completed |
+| 3 | Shopping Cart | Completed |
+| 4 | Student Record Manager | Completed |
+| 5 | Unique Student Registration System | Completed |
+
+## Currently Learning
+
+- List comprehensions
+- Functions in depth
+- Advanced function arguments
+- Recursion
+- Modules and packages
 
 ## Repository Structure
 
@@ -26,9 +62,9 @@ Python/
 ├── Day-2/
 ├── Day-3/
 ├── Day-4/
-└── ...
+├── Day-5/
+├── ...
+└── README.md
 ```
 
-## My Goal
-
-My goal is to build a strong programming foundation, improve my problem-solving skills, and eventually use Python to build real-world backend applications.
+Each day contains my coding exercises, and practical implementations.
