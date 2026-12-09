@@ -32,3 +32,12 @@ print(sum_of_numbers(10))
 print(sum_of_numbers(0))
 print(sum_of_numbers(1))
 
+#Calculate a number raised to a non-negative integer exponent.
+
+def power(base,exponent):
+  if exponent == 0:
+    return 1
+  return base * power(base,exponent-1)
+
+print(power(2,3))
+print(power(5,3))
