@@ -125,3 +125,21 @@ print(text.find("python"))
 print(text.find("java"))
 print(text.index("python"))
 # print(text.index("java")) #index Error
+
+
+#splitting string
+
+text = "Python Java C++"
+
+languages = text.split()
+print(languages)
+
+text = "Mango,Banana,Apple"
+
+fruits = text.split(",")
+print(fruits)
+
+#join text
+
+print((", ").join(languages))
+print((" ").join(fruits))
