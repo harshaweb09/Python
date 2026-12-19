@@ -41,3 +41,27 @@ print(text[5:1:-2])
 # text = "python"
 # print(text[0] = "J")
 
+#length 
+
+text = "python"
+
+print(len(text))
+print(type(text))
+
+#concatenation
+
+name = "Harsha"
+age = 20
+
+print(f"{name} is {age} years old")
+print(name+" is " + str(age) + " years old")
+
+#repetition
+
+seperator = "-" * 22
+print(seperator)
+
+star = "*"
+stars = star * 10
+
+print(stars)
