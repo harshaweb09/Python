@@ -65,3 +65,63 @@ star = "*"
 stars = star * 10
 
 print(stars)
+
+#string methods
+
+
+#case conversion methods
+
+text = "PYtHon language"
+
+print(text.upper())
+print(text.lower())
+print(text.capitalize())
+print(text.title())
+print(text.swapcase())
+
+
+#remove white space
+
+text = "      python       "
+
+print(text.strip())
+print(text.lstrip())
+print(text.rstrip())
+
+
+#check beginning and ending
+
+text = "python"
+
+print(text.startswith("py"))
+print(text.startswith("Py"))
+print(text.endswith("on"))
+print(text.endswith("n"))
+
+
+#membership checking
+
+text = "python"
+
+print("o" in text)
+print("o" not in text)
+print("J" not in text)
+
+
+#replace text
+
+text = "My favourite programming language is python"
+
+print(text)
+print(text.replace("python","java"))
+
+
+#finding in text
+
+text = "My favourite programming language is python"
+
+print(text.count("a"))
+print(text.find("python"))
+print(text.find("java"))
+print(text.index("python"))
+# print(text.index("java")) #index Error
